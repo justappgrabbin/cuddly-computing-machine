@@ -1,0 +1,15 @@
+{
+  "combined_from": [
+    "Kimi_Agent_Deployment_64 Gnome Model_v1.zip",
+    "living-os (2).zip"
+  ],
+  "primary_project_root": "living-os/",
+  "functional_client_root": "living-os/client/",
+  "vite_entry": "living-os/client/index.html -> /src/main.tsx",
+  "added_static_build_locations": [
+    "living-os/client/public/kimi-agent-deployment/",
+    "living-os/archived-builds/Kimi_Agent_Deployment_64_Gnome_Model_v1/"
+  ],
+  "source_archives_preserved": "living-os/_source_archives/",
+  "note": "The living-os project structure is preserved. The Kimi static build is added under client/public so Vite copies it during build, and also archived unchanged. No files from either zip were intentionally omitted."
+}
